@@ -21,7 +21,7 @@ I'm currently expanding my knowledge in **Python, Back-end Development, and Soft
 Check out my repositories to explore my projects and development journey.
 
 ### 📫 Connect with Me
-- GitHub: [@saalexan](https://github.com/sabinoalexandre)
+- GitHub: [@sabinoalexandre](https://github.com/sabinoalexandre)
 
 ---
 
