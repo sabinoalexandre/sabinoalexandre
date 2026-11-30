@@ -21,7 +21,10 @@ I'm currently expanding my knowledge in **Python, Back-end Development, and Soft
 Check out my repositories to explore my projects and development journey.
 
 ### 📫 Connect with Me
+- Portfolio: [@sabinoalexandre](https://sabinoalexandre.me)
 - GitHub: [@sabinoalexandre](https://github.com/sabinoalexandre)
+- Linkedin: [@sabinoalexandre](https://linkedin.com/in/sabinoalexandre)
+- LeetCode: [@sabinoalexandre](https://leetcode.com/u/sabinoalexandre)
 
 ---
 
