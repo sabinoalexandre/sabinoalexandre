@@ -1,6 +1,6 @@
 # sabinoalexandre
 ---
-# Hi, I'm Sabino Alexandre 👋
+# Hi, I'm Sabino Alexandre! 👋
 
 I'm a software developer passionate about technology, problem-solving, and building meaningful digital solutions.
 
@@ -11,7 +11,6 @@ I'm currently expanding my knowledge in **Python, Back-end Development, and Soft
 - 🐍 Currently focused on Python and Back-end Development.
 - 🧠 Always learning, experimenting, and improving.
 - 🛠️ Building projects to turn ideas into reality.
-- 🌍 Based in Angola.
 
 ### 🧰 Technologies & Tools
 - **Languages:** Python, C++, SQL
@@ -22,7 +21,7 @@ I'm currently expanding my knowledge in **Python, Back-end Development, and Soft
 Check out my repositories to explore my projects and development journey.
 
 ### 📫 Connect with Me
-- GitHub: [@saalexan](https://github.com/saalexan)
+- GitHub: [@saalexan](https://github.com/sabinoalexandre)
 
 ---
 
