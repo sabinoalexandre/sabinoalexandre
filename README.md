@@ -118,7 +118,7 @@ Explore more projects on my [GitHub repositories](https://github.com/sabinoalexa
 
 ---
 
-### 🤝 Let's Connect!
+### Let's Connect!
 
 I'm always open to collaborating on interesting projects,
 sharing knowledge, and connecting with other developers.
