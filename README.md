@@ -90,10 +90,16 @@ Explore more projects on my [GitHub repositories](https://github.com/sabinoalexa
 ---
 
 ## GitHub Statistics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sabinoalexandre&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabinoalexandre&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=sabinoalexandre&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="180"
+    alt="GitHub Stats"
+  /> <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sabinoalexandre&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
